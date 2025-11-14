@@ -17,13 +17,18 @@
 
 body {
   margin: 0;
-  display: flex;
-  place-items: center;
   min-width: 320px;
   min-height: 100vh;
 }
 
 
+html, body {
+  overflow-x: hidden;
+}
+
+* {
+  box-sizing: border-box;
+}
 
 
 @layer utilities {
@@ -35,3 +40,4 @@ body {
     @apply border border-dashed border-[#FFCE22] p-5 rounded-xl;
   }
 }
+
